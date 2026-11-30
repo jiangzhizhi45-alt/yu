@@ -78,7 +78,7 @@
 
         async function getDailyCode() {
             try {
-                const response = await fetch('https://script.google.com/macros/s/AKfycbypuE2nBErbJwEEW94IaC3DDb3pYISwU0I9Hdg1hHq2NrNCs2TEtQCxqcWIn46d9JIW/exec'); // 替換為新的 Google Apps Script Web 應用程式 URL
+                const response = await fetch('https://script.google.com/macros/s/AKfycbx-9Y3R0qUxjATBE30YtURMIAb1pvkd4RgKvmxmpmRcA_Mc3nNy4t9t8KoCldUKVP8SPQ/exec'); // 替換為新的 Google Apps Script Web 應用程式 URL
                 const data = await response.json();
                 return data.code;
             } catch (error) {
