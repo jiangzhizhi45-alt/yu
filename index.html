@@ -62,7 +62,7 @@
 
         async function initializeLIFF() {
             try {
-                await liff.init({ liffId: '2009006016-kLDzIOk6' }); // 替換為新的LIFF ID
+                await liff.init({ liffId: '2012881518-2YFm6eSW' }); // 替換為新的LIFF ID
                 if (!liff.isLoggedIn()) {
                     liff.login();
                 } else {
@@ -110,7 +110,7 @@
                 }
 
                 // Google 表單預填連結
-                const formUrl = 'https://docs.google.com/forms/d/e/1FAIpQLScnintt4_Qahqsttx9HpeM-Su7Z0X4NOHrwL1w-lx-zaYW01Q/formResponse'; // 替換為新的打卡問卷ID
+                const formUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSfa-6J5UFta9II_HJNczBrnlZH328OKxEpZCN9KXOYaWy9E9A/formResponse'; // 替換為新的打卡問卷ID
                 const prefilledUrl = `${formUrl}?=usp=pp_url&entry.1366094180=${encodeURIComponent(shift)}&entry.538125100=${encodeURIComponent(userId)}&entry.1841717274=${encodeURIComponent(qrContent)}`;
 
                 // 自動提交表單（使用 iframe 隱藏提交過程）
